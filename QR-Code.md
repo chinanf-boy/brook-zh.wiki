@@ -1,5 +1,5 @@
 
-QR数据Formart:
+QR数据格式:
 
 ```
 brook://urlencode(MODE SERVER PASSWORD)
@@ -7,9 +7,9 @@ brook://urlencode(MODE SERVER PASSWORD)
 
 > urlencode()是一个虚拟的RFC3986函数,意味着在括号中编码字符串
 
-模式:`default`要么`stream`
+模式:`default`或`stream`
 
-例
+例子
 
 -   模式:`default`
 -   服务器:`1.2.3.4:5`
